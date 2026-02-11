@@ -1,0 +1,7 @@
+## Interface: 120001
+## Title: NoLuaWarnings
+## Notes: Hides UI error messages and disables script errors.
+## Author: Essence
+## Version: 1.0
+
+NoLuaWarnings.lua
